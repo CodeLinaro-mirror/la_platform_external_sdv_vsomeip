@@ -14,11 +14,12 @@ third_party {
     type: HOMEPAGE
     value: "https://wiki.covesa.global/display/WIK4/VSOMEIP"
   }
-  url: {
-    type: GIT
-    value: "https://github.com/COVESA/vsomeip"
+  identifier {
+    type: "Git"
+    value: "https://github.com/COVESA/vsomeip.git"
+    version: "0403c36f9aeb1fb0c332b6482e87b445621eeaf9"
+    closest_version: "3.1.37.1"
   }
-  version: "3.1.37.1"
   last_upgrade_date { year: 2023 month: 9 day: 4 }
   license_type: RECIPROCAL
 }
